@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gmail MCP</title>
+<style>
+  :root { --bg: #fafafa; --fg: #1f2328; --muted: #59636e; --accent: #0969da; --card: #ffffff; --line: #d1d9e0; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0d1117; --fg: #e6edf3; --muted: #9198a1; --accent: #4493f8; --card: #151b23; --line: #3d444d; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 16px; }
+  h1 { font-size: 1.8rem; margin: 0 0 8px; }
+  .lead { color: var(--muted); margin: 0 0 32px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 20px; margin-bottom: 16px; }
+  .card h2 { font-size: 1.1rem; margin: 0 0 8px; }
+  .card p { margin: 0; }
+  a { color: var(--accent); }
+  footer { margin-top: 40px; color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Gmail MCP</h1>
+  <p class="lead">Eine private Anwendung, mit der ich meine eigenen Gmail-Konten automatisiert verwalte.</p>
+
+  <div class="card">
+    <h2>Was ist das?</h2>
+    <p>Gmail MCP ist ein kleines, selbst geschriebenes Programm. Es verbindet meine eigenen Gmail-Konten mit einem KI-Assistenten, damit dieser E-Mails sortieren, Labels setzen und Wochenberichte erstellen kann.</p>
+  </div>
+
+  <div class="card">
+    <h2>Wer nutzt es?</h2>
+    <p>Ausschließlich ich selbst, für meine eigenen Konten. Die Anwendung wird nicht öffentlich angeboten und ist nicht für andere Personen gedacht.</p>
+  </div>
+
+  <div class="card">
+    <h2>Datenschutz</h2>
+    <p>Wie mit Daten umgegangen wird, steht in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+  </div>
+
+  <footer>Private, nicht kommerzielle Anwendung.</footer>
+</main>
+</body>
+</html>
