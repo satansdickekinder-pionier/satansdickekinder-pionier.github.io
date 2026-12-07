@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gmail MCP – Datenschutz</title>
+<style>
+  :root { --bg: #fafafa; --fg: #1f2328; --muted: #59636e; --accent: #0969da; --line: #d1d9e0; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0d1117; --fg: #e6edf3; --muted: #9198a1; --accent: #4493f8; --line: #3d444d; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 16px; }
+  h1 { font-size: 1.8rem; margin: 0 0 8px; }
+  h2 { font-size: 1.15rem; margin: 32px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+  .lead { color: var(--muted); margin: 0 0 8px; }
+  a { color: var(--accent); }
+  ul { padding-left: 20px; }
+</style>
+</head>
+<body>
+<main>
+  <p><a href="index.html">← Gmail MCP</a></p>
+  <h1>Datenschutzerklärung</h1>
+  <p class="lead">Stand: Dezember 2026</p>
+
+  <h2>1. Um welche Anwendung geht es?</h2>
+  <p>„Gmail MCP“ ist eine private Desktop-Anwendung. Ich nutze sie ausschließlich selbst, um meine eigenen Gmail-Konten zu verwalten. Andere Personen nutzen die Anwendung nicht.</p>
+
+  <h2>2. Welche Daten werden verarbeitet?</h2>
+  <p>Mit meiner Zustimmung greift die Anwendung über die Gmail-API von Google auf meine eigenen Gmail-Konten zu (Berechtigung <code>gmail.modify</code>). Dazu gehören:</p>
+  <ul>
+    <li>E-Mails und deren Inhalte, Absender, Betreff und Datum,</li>
+    <li>Labels (Ordner) und der Status von E-Mails (z. B. gelesen, archiviert),</li>
+    <li>die E-Mail-Adresse des jeweiligen Kontos.</li>
+  </ul>
+
+  <h2>3. Wofür werden die Daten genutzt?</h2>
+  <p>Nur für meine eigene Postfachverwaltung: E-Mails sortieren und mit Labels versehen, Spam prüfen, Ausgaben aus Rechnungen zusammenfassen und mir daraus Berichte erstellen. Dafür werden E-Mail-Inhalte an den KI-Assistenten „Claude“ (Anthropic) übermittelt, den ich selbst mit meinem eigenen Konto nutze.</p>
+
+  <h2>4. Weitergabe</h2>
+  <p>Die Daten werden nicht verkauft, nicht für Werbung genutzt und nicht an Dritte weitergegeben, mit Ausnahme der in Punkt 3 genannten Verarbeitung durch den von mir genutzten KI-Assistenten.</p>
+  <p>Die Nutzung von Daten, die über Google-APIs empfangen werden, entspricht der <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, einschließlich der Anforderungen zur eingeschränkten Nutzung („Limited Use“).</p>
+
+  <h2>5. Speicherung</h2>
+  <p>Die Zugangsdaten (OAuth-Tokens) werden nur lokal auf meinem eigenen Gerät gespeichert und sind vor dem Zugriff anderer geschützt. Die Anwendung legt keine eigene Datenbank mit E-Mail-Inhalten an.</p>
+
+  <h2>6. Widerruf</h2>
+  <p>Der Zugriff kann jederzeit unter <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> widerrufen werden. Danach kann die Anwendung nicht mehr auf das Konto zugreifen.</p>
+</main>
+</body>
+</html>
